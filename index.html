@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4EBDD">
+  <title>Planifica tu clase | Clases con el profe Esteban</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <p class="brand">Clases con el profe <span>Esteban</span></p>
+    <p class="context">Práctica de desarrollo web</p>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <h1 id="titulo">Planifica <em>tu clase</em></h1>
+        <p>Elige un día para practicar, indica cuántos estudiantes participarán y prepara los materiales para la sesión.</p>
+      </div>
+      <div class="plan">
+        <p class="hours">9:00 a 12:00</p>
+        <ul>
+          <li>De lunes a jueves</li>
+          <li>Sesiones de 1 a 4 estudiantes</li>
+          <li>Práctica guiada y espacio para preguntas</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="planner">
+      <div class="options">
+        <section class="card" aria-labelledby="sesion">
+          <h2 id="sesion">Tu sesión</h2>
+          <div class="fields">
+            <label for="dia">Día
+              <select id="dia">
+                <option>Lunes</option>
+                <option>Martes</option>
+                <option>Miércoles</option>
+                <option>Jueves</option>
+              </select>
+            </label>
+            <label for="estudiantes">Estudiantes
+              <select id="estudiantes">
+                <option value="1">1 estudiante</option>
+                <option value="2">2 estudiantes</option>
+                <option value="3">3 estudiantes</option>
+                <option value="4">4 estudiantes</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="materiales">
+          <h2 id="materiales">Materiales para la clase</h2>
+          <p class="section-note">Precios de ejemplo para practicar el cálculo del presupuesto.</p>
+          <!-- Cada fila guarda su precio unitario en soles. -->
+          <ul class="menu">
+            <li class="product" data-price="12">
+              <div><h3>Guía de estudio</h3><p>S/ 12</p></div>
+            </li>
+            <li class="product" data-price="11">
+              <div><h3>Cuaderno de ejercicios</h3><p>S/ 11</p></div>
+            </li>
+            <li class="product" data-price="9">
+              <div><h3>Ficha de repaso</h3><p>S/ 9</p></div>
+            </li>
+            <li class="product" data-price="10">
+              <div><h3>Guía de laboratorio</h3><p>S/ 10</p></div>
+            </li>
+            <li class="product" data-price="18">
+              <div><h3>Paquete de guía y ejercicios</h3><p>S/ 18</p></div>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="card summary" aria-labelledby="resumen">
+        <h2 id="resumen">Resumen de la clase</h2>
+        <p class="session-summary" id="detalle-sesion">Lunes · 1 estudiante</p>
+        <ul class="order" id="seleccion-materiales" aria-label="Materiales seleccionados">
+          <li>Aún no has elegido materiales.</li>
+        </ul>
+        <div class="total">
+          <span id="etiqueta-total">Total estimado</span>
+          <output id="total" aria-labelledby="etiqueta-total">S/ 0.00</output>
+        </div>
+        <a class="reserve" id="consulta" target="_blank" rel="noopener noreferrer">Solicitar clase por WhatsApp <span aria-hidden="true">↗</span></a>
+        <p class="summary-note">El mensaje se prepara con un número de prueba.</p>
+      </aside>
+    </div>
+    <noscript><p>Activa JavaScript para elegir cantidades y preparar tu solicitud de clase.</p></noscript>
+  </main>
+
+</body>
+</html>
